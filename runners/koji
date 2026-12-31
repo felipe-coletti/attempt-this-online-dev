@@ -1,0 +1,5 @@
+#!/bin/sh
+
+cd /ATO/context
+ln -s /ATO/code /ATO/code.kj
+/ATO/yargs %1 /ATO/options /ATO/yargs %2 /ATO/arguments kojic run %1 /ATO/code.kj %2 < /ATO/input

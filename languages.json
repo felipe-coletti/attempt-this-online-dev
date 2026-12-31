@@ -467,6 +467,14 @@
         "url": "https://github.com/knight-lang/knight-lang",
         "sbcs": false
     },
+    "koji": {
+        "name": "Koji",
+        "hello_world": {"code": "print('Hello, World!')", "output": "Hello, World!\n"},
+        "image": "registry.gitlab.pxeger.com/attempt-this-online/languages/koji:latest",
+        "version": "0.7",
+        "url": "https://koji-lang.dev",
+        "sbcs": false
+    },
     "kotlin": {
         "name": "Kotlin",
         "hello_world": {"code": "print(\"Hello, World!\")", "output": "Hello, World!"},
